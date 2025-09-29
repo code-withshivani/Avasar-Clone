@@ -1,0 +1,146 @@
+ *{
+  margin: 0;
+  padding: 0%;
+  box-sizing: border-box;
+ }
+.saving-account {
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.header h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.see-more {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.bankContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15px, 1fr));
+  gap: 20px;
+}
+
+.bankCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.1s ease, box-shadow 0.3s ease;
+}
+
+.bankCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.bankCard .logo {
+  width: 50px;
+  height: 40px;
+  object-fit: contain;
+  /* border-radius: 50%; */
+  border: 1px solid #ddd;
+  /* margin-bottom: 12px; */
+}
+
+.bankCard h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 8px 0;
+}
+
+.bankCard p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 0 16px 0;
+}
+
+ .coin-btn {
+  background :#fefefe; 
+  color: #2563eb;
+    border: 1px solid #2563eb;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin-bottom: 8px;
+}
+
+.bankCard button:hover {
+  background:#2563eb;
+  color:#ffffff;
+ 
+}
+.logo-container {
+  width: 70px;
+  height: 70px;
+  margin: 0px auto 15px auto;
+  border-radius: 50%;
+  background-color: #e4e5e6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* media */
+
+ @media (min-width: 1024px) and (max-width: 1366px) {
+  .saving-account {
+    padding: 32px;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+
+  .see-more {
+    font-size: 15px;
+  }
+
+  .bankContainer {
+    grid-template-columns: repeat(4, 1fr); /* 3 cards per row */
+    gap: 24px;
+  }
+
+  .bankCard {
+    padding: 20px;
+  }
+
+  .logo {
+    width: 72px;
+    height: 72px;
+  }
+
+  .bankCard h2 {
+    font-size: 18px;
+  }
+
+  .bankCard p {
+    font-size: 14px;
+  }
+
+  .bankCard .coin-btn {
+    font-size: 14px;
+    padding: 10px 18px;
+  }
+
+  .coins-text {
+    font-size: 14px;
+  }
+}
